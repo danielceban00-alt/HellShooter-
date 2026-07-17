@@ -1,0 +1,9 @@
+# NetBeans build files
+build/
+dist/
+
+# Compiled Java files
+*.class
+
+# NetBeans private settings
+nbproject/private/
